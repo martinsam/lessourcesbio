@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Evènements on LesSources.bio</title>
+    <link>http://localhost:56695/ev%C3%A8nements/</link>
+    <description>Recent content in Evènements on LesSources.bio</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:56695/ev%C3%A8nements/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bud Parr</title>
+      <link>http://localhost:56695/ev%C3%A8nements/bud-parr/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:56695/ev%C3%A8nements/bud-parr/</guid>
+      <description>&lt;p&gt;Bio goes here.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Test Author</title>
+      <link>http://localhost:56695/ev%C3%A8nements/test-author/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:56695/ev%C3%A8nements/test-author/</guid>
+      <description>&lt;p&gt;Bio goes here.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
