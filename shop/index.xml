@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Vente à la ferme on LesSources.bio</title>
-    <link>https://github.com/martinsam/lessources-bio/shop/</link>
+    <link>https://martinsam.github.io/lessourcesbio/shop/</link>
     <description>Recent content in Vente à la ferme on LesSources.bio</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="https://github.com/martinsam/lessources-bio/shop/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://martinsam.github.io/lessourcesbio/shop/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
